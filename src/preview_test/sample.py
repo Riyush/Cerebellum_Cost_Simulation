@@ -2,7 +2,6 @@ import os
 from pathlib import Path
 
 import streamlit as st
-from dotenv import dotenv_values
 
 from src.simulate_test.sample_data import SampleGenerationError, generate_stress_sample
 
@@ -17,7 +16,12 @@ def server_api_key(name="OpenAI_API_KEY"):
         key = None
     if key:
         return key
-    settings = dotenv_values(Path(__file__).resolve().parents[2] / ".env", interpolate=False)
+    env_file = Path(__file__).resolve().parents[2] / ".env"
+    if not env_file.is_file():
+        return None
+    from dotenv import dotenv_values
+
+    settings = dotenv_values(env_file, interpolate=False)
     return settings.get(name)
 
 

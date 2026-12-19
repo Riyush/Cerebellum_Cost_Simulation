@@ -1,5 +1,7 @@
 # Cerebellum Cost Simulator
 
+**[Open the live simulator](https://cerebellum-cost-simulation.streamlit.app/)**
+
 Test an inference workflow on Cerebellum, measure how it handles a burst of traffic, and compare the projected monthly bill with renting a GPU by the hour. The Streamlit dashboard lets you change traffic, pricing, and operating hours without running another paid test.
 
 **The screenshots use synthetic results to illustrate the dashboard.** The latency, success rate, and cost difference shown here are examples.

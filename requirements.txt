@@ -1,0 +1,7 @@
+streamlit>=1.40,<2
+jsonschema>=4.18,<5
+requests>=2.31,<3
+referencing>=0.28,<1
+python-dotenv>=1,<2
+altair>=5.4,<7
+openai=3.73
